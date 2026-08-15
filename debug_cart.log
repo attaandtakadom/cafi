@@ -1,0 +1,1139 @@
+Array
+(
+    [timestamp] => 2025-07-24 22:42:22
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 132
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36704
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryZzyjlAfwNB57bWs7
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryZzyjlAfwNB57bWs7
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=44
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753396942.0401
+            [REQUEST_TIME] => 1753396942
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:42:22
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 132
+            [color] => 
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36706
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 337
+            [HTTP_CONTENT_LENGTH] => 337
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundarylmAttwQEYwbtUm4B
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundarylmAttwQEYwbtUm4B
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=44
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753396942.0852
+            [REQUEST_TIME] => 1753396942
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:42:35
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36756
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundary3pQ1T541aTMWTbSA
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundary3pQ1T541aTMWTbSA
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753396955.6982
+            [REQUEST_TIME] => 1753396955
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:42:35
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36758
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 337
+            [HTTP_CONTENT_LENGTH] => 337
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundarykW32LdM7qDuX0rMN
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundarykW32LdM7qDuX0rMN
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753396955.7328
+            [REQUEST_TIME] => 1753396955
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:25
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36762
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryNtjDISWifTslcwii
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryNtjDISWifTslcwii
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397005.2905
+            [REQUEST_TIME] => 1753397005
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:25
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36764
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 337
+            [HTTP_CONTENT_LENGTH] => 337
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryfDITZhNiJNVBIgQj
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryfDITZhNiJNVBIgQj
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397005.3701
+            [REQUEST_TIME] => 1753397005
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:31
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36766
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryioF6YUEPBEa6TIrr
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryioF6YUEPBEa6TIrr
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397011.2719
+            [REQUEST_TIME] => 1753397011
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:31
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36768
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 337
+            [HTTP_CONTENT_LENGTH] => 337
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundarycT5KjDtP9arHihBs
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundarycT5KjDtP9arHihBs
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397011.2837
+            [REQUEST_TIME] => 1753397011
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:38
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36770
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundary2F1xm43xErrTZ995
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundary2F1xm43xErrTZ995
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397018.166
+            [REQUEST_TIME] => 1753397018
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:38
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36772
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 337
+            [HTTP_CONTENT_LENGTH] => 337
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundarySbl79RfufQrbbqFs
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundarySbl79RfufQrbbqFs
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397018.175
+            [REQUEST_TIME] => 1753397018
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:41
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36774
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryROZtSbhAJpseLO3d
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryROZtSbhAJpseLO3d
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397021.8457
+            [REQUEST_TIME] => 1753397021
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:41
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36776
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 337
+            [HTTP_CONTENT_LENGTH] => 337
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryj8X9zfnxXMYuyBcz
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryj8X9zfnxXMYuyBcz
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397021.8633
+            [REQUEST_TIME] => 1753397021
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:47
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36778
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryzjx7v9T5tmbDrXU1
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryzjx7v9T5tmbDrXU1
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397027.4841
+            [REQUEST_TIME] => 1753397027
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:43:47
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36780
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 337
+            [HTTP_CONTENT_LENGTH] => 337
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryo3evFiXBCZ9qBrLt
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryo3evFiXBCZ9qBrLt
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397027.4989
+            [REQUEST_TIME] => 1753397027
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:44:31
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36782
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryBhdwVdvrcA6NvgRf
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryBhdwVdvrcA6NvgRf
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397071.9305
+            [REQUEST_TIME] => 1753397071
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:44:32
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36784
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 337
+            [HTTP_CONTENT_LENGTH] => 337
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundary6BAmrTvUiAsBWC5s
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundary6BAmrTvUiAsBWC5s
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397072.0394
+            [REQUEST_TIME] => 1753397072
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:45:03
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36786
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryQoJVE86t76J62WFU
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryQoJVE86t76J62WFU
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397103.318
+            [REQUEST_TIME] => 1753397103
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:45:03
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36788
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 337
+            [HTTP_CONTENT_LENGTH] => 337
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryy3rjGYHOsiPBKynr
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryy3rjGYHOsiPBKynr
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397103.3704
+            [REQUEST_TIME] => 1753397103
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:48:24
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [name] => عباية
+            [price] => 120.00
+            [image] => ../uploads/img/686fd26a794bd_a4.jpg
+            [quantity] => 1
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36850
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 670
+            [HTTP_CONTENT_LENGTH] => 670
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryipf2B3IgUIePinw7
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryipf2B3IgUIePinw7
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397304.486
+            [REQUEST_TIME] => 1753397304
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:48:24
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [name] => عباية
+            [price] => 120.00
+            [image] => ../uploads/img/686fd26a794bd_a4.jpg
+            [quantity] => 1
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36852
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 667
+            [HTTP_CONTENT_LENGTH] => 667
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundary4jKZtSzc8s7cyC6G
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundary4jKZtSzc8s7cyC6G
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397304.5019
+            [REQUEST_TIME] => 1753397304
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:48:32
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [name] => عباية
+            [price] => 120.00
+            [image] => ../uploads/img/686fd26a794bd_a4.jpg
+            [quantity] => 1
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36854
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 670
+            [HTTP_CONTENT_LENGTH] => 670
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryzUJASFx9FtweL3Bo
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryzUJASFx9FtweL3Bo
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397312.9725
+            [REQUEST_TIME] => 1753397312
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:48:32
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [name] => عباية
+            [price] => 120.00
+            [image] => ../uploads/img/686fd26a794bd_a4.jpg
+            [quantity] => 1
+            [selected_color] => 
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36856
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 667
+            [HTTP_CONTENT_LENGTH] => 667
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryicWXikDL226vy8Qp
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryicWXikDL226vy8Qp
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397312.9939
+            [REQUEST_TIME] => 1753397312
+        )
+
+)
+Array
+(
+    [timestamp] => 2025-07-24 22:51:27
+    [session_id] => 
+    [post_data] => Array
+        (
+            [product_id] => 129
+            [color] => 
+            [redirect] => cart1.php
+        )
+
+    [server_data] => Array
+        (
+            [DOCUMENT_ROOT] => /var/www/html/subermarket
+            [REMOTE_ADDR] => ::1
+            [REMOTE_PORT] => 36912
+            [SERVER_SOFTWARE] => PHP 8.2.29 Development Server
+            [SERVER_PROTOCOL] => HTTP/1.1
+            [SERVER_NAME] => localhost
+            [SERVER_PORT] => 3000
+            [REQUEST_URI] => /add_to_cart.php
+            [REQUEST_METHOD] => POST
+            [SCRIPT_NAME] => /add_to_cart.php
+            [SCRIPT_FILENAME] => /var/www/html/subermarket/add_to_cart.php
+            [PHP_SELF] => /add_to_cart.php
+            [HTTP_HOST] => localhost:3000
+            [HTTP_CONNECTION] => keep-alive
+            [CONTENT_LENGTH] => 340
+            [HTTP_CONTENT_LENGTH] => 340
+            [HTTP_SEC_CH_UA] => ".Not/A)Brand";v="99", "Google Chrome";v="103", "Chromium";v="103"
+            [HTTP_SEC_CH_UA_MOBILE] => ?0
+            [HTTP_USER_AGENT] => Mozilla/5.0 (X11; CrOS x86_64 14816.131.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36
+            [HTTP_SEC_CH_UA_PLATFORM] => "Chrome OS"
+            [CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryzrKOfAT4SqpECw3l
+            [HTTP_CONTENT_TYPE] => multipart/form-data; boundary=----WebKitFormBoundaryzrKOfAT4SqpECw3l
+            [HTTP_ACCEPT] => */*
+            [HTTP_ORIGIN] => http://localhost:3000
+            [HTTP_SEC_FETCH_SITE] => same-origin
+            [HTTP_SEC_FETCH_MODE] => cors
+            [HTTP_SEC_FETCH_DEST] => empty
+            [HTTP_REFERER] => http://localhost:3000/products.php?section=45
+            [HTTP_ACCEPT_ENCODING] => gzip, deflate, br
+            [HTTP_ACCEPT_LANGUAGE] => ar,en-US;q=0.9,en;q=0.8
+            [HTTP_COOKIE] => PHPSESSID=5n4jujoufs1v5t5h8j0v05hpgn
+            [REQUEST_TIME_FLOAT] => 1753397487.0327
+            [REQUEST_TIME] => 1753397487
+        )
+
+)
